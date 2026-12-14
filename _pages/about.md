@@ -10,23 +10,16 @@ redirect_from:
 
 **Computational materials science · Halide perovskites · Semiconductor interfaces**
 
-I am a postdoctoral researcher at Institut FOTON, INSA Rennes (France). I use first-principles (DFT) and semi-empirical (DFTB) simulations to understand the electronic structure of semiconductor surfaces, interfaces and heterostructures, with a focus on halide perovskites for photovoltaics and optoelectronics.
+I am a postdoctoral researcher at Institut FOTON, INSA Rennes (France). I use first-principles (DFT) simulations to understand the electronic structure of semiconductor surfaces, interfaces and heterostructures, with a focus on halide perovskites for photovoltaics and optoelectronics.
 
 [Research](#research-directions){: .btn .btn--primary} [Publications](/publications/){: .btn .btn--primary} [CV](/cv/){: .btn .btn--primary} [Contact](#contact){: .btn .btn--primary}
 
 Research vision
 ======
-Interfaces decide how charge moves in a device: where carriers go, where they recombine and how much voltage is lost. My goal is to predict band alignment and interface electronic structure at realistic length scales, by combining accurate first-principles methods with fast semi-empirical approaches.
+"Often, it may be said that the interface is the device" - Herbert Kroemer (Nobel Laureate) 
 
 Research directions
 ======
-
-### Band alignment in perovskite heterostructures (DFTB)
-<!-- To add a figure: upload it to /images and uncomment the next line -->
-<!-- ![Band alignment](/images/research-dftb.png) -->
-Semi-empirical DFTB approaches to compute band offsets at hybrid perovskite heterostructures, at system sizes beyond standard DFT.
-
-*DFTB · band offsets · hybrid perovskites*
 
 ### Electronic structure of halide perovskites
 <!-- ![Perovskites](/images/research-perovskites.png) -->
