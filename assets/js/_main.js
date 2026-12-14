@@ -16,7 +16,7 @@ const browserPref = window.matchMedia && window.matchMedia('(prefers-color-schem
 function determineComputedTheme() {
   // Determine the expected state of the theme toggle, which can be "dark", "light", or default "system"
   let themeSetting = localStorage.getItem("theme");
-  themeSetting = (themeSetting != "dark" && themeSetting != "light" && themeSetting != "system") ? "system" : themeSetting;
+  themeSetting = (themeSetting != "dark" && themeSetting != "light" && themeSetting != "system") ? "dark" : themeSetting;
 
   // Return the setting if set, or use the browser preference
   if (themeSetting != "system") {
