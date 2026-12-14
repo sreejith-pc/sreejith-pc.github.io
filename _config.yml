@@ -8,8 +8,8 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+site_theme               : "contrast" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+#title                    : "Your Name / Site Title"
 title_separator          : "-"
 name                     : &name "Your Name"
 description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -27,8 +27,8 @@ author:
   name             : "Sreejith PALLIKKARA CHANDRASEKHARAN"
   pronouns         : # example: "she/her"  
   bio              : "Post-Doc at Institut FOTON, whose research focuses on the physical processes of semiconductor nanostructures, including III-V semiconductor nanostructures for silicon photonics, energy harvesting, and water-splitting applications, as well as hybrid perovskites for photovoltaics. His recent scientific interests include: First-principles and semi-empirical simulations of hybrid perovskite materials for optoelectronics and photovoltaics; Applying electronic structure methods beyond standard DFT."
-  location         : "Earth"
-  employer         : "Red Brick University"
+  location         : "Rennes, France"
+  #employer         : "Red Brick University"
   uri              : # URL
   email            : "none@example.org" 
 
