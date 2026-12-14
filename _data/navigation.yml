@@ -9,7 +9,7 @@
 
 main:
   - title: "Research"
-    url: /research-directions
+    url: /research-directions/
     
   - title: "Publications"
     url: /publications/
