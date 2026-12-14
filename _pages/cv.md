@@ -9,37 +9,33 @@ redirect_from:
 
 {% include base_path %}
 
+Current position
+======
+* **Postdoctoral researcher**, Institut FOTON, INSA Rennes, France ([start year] – present)
+  * Simulation of halide perovskite materials for optoelectronics and photovoltaics
+  * Supervisor: Prof. Jacky Even
+
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* **Ph.D.**, INSA Rennes (Institut FOTON), University of Rennes, France, 2025
+  * Thesis: DFT modelling of III-V semiconductor surfaces and interfaces on silicon
+  * Defended 29 October 2025
+* **[Master's degree]**, Central University of Punjab, India, 2021
+* **[Bachelor's degree]**, University of Calicut, India, 2019
 
-Work experience
+Research interests
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Hybrid halide perovskites: electronic structure, interfaces and heterostructures
+* Band alignment at interfaces with semi-empirical DFTB methods
+* III-V semiconductors on silicon for photonics, energy harvesting and water splitting
+* Electronic-structure methods beyond standard DFT
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* First-principles simulations: DFT ([codes you use, e.g. VASP, Quantum ESPRESSO, CP2K])
+* Semi-empirical simulations: DFTB ([code, e.g. DFTB+])
+* [Programming / scripting: e.g. Python, Bash]
+* [Languages: e.g. English, French]
 
 Publications
 ======
@@ -47,18 +43,8 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-Talks
+Talks and posters
 ======
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
