@@ -1,53 +1,60 @@
 ---
 permalink: /
+layout: splash
 title: "Sreejith Pallikkara Chandrasekharan"
 excerpt: "Computational materials science · Halide perovskites · Semiconductor interfaces"
-author_profile: true
-redirect_from: 
+author_profile: false
+redirect_from:
   - /about/
   - /about.html
 ---
 
-**Computational materials science · Halide perovskites · Semiconductor interfaces**
+<!-- ============ ABOUT ME ============ -->
+<section class="hp-hero">
+  <div class="hp-hero__inner">
+    <div>
+      <h1 class="hp-name">Sreejith Pallikkara<br>Chandrasekharan</h1>
+      <p class="hp-intro">I am a postdoctoral researcher at Institut FOTON, INSA Rennes (France). I use first-principles (DFT) simulations to understand the electronic structure of semiconductor surfaces, interfaces and heterostructures, with a focus on halide perovskites for photovoltaics and optoelectronics.</p>
+    </div>
+    <div class="hp-photo-wrap">
+      <div class="hp-photo"><img src="/images/photo_cv.jpeg" alt="Sreejith Pallikkara Chandrasekharan"></div>
+      <p class="hp-where">Rennes, France</p>
+    </div>
+  </div>
+</section>
 
-I am a postdoctoral researcher at Institut FOTON, INSA Rennes (France). I use first-principles (DFT) simulations to understand the electronic structure of semiconductor surfaces, interfaces and heterostructures, with a focus on halide perovskites for photovoltaics and optoelectronics.
+<!-- ============ RESEARCH VISION ============ -->
+<section class="hp-section" id="research-vision">
+  <h2 class="hp-label">Research vision</h2>
+  <p class="hp-quote">“Often, it may be said that the <span>interface is the device</span>.”</p>
+  <p class="hp-who">— Herbert Kroemer, Nobel Laureate</p>
+</section>
 
-[Research](#research-directions){: .btn .btn--primary} [Publications](/publications/){: .btn .btn--primary} [CV](/cv/){: .btn .btn--primary} [Contact](#contact){: .btn .btn--primary}
+<!-- ============ RESEARCH DIRECTIONS ============ -->
+<section class="hp-section" id="research-directions">
+  <h2 class="hp-label">Research directions</h2>
+  <div class="hp-cards">
 
-Research vision
-======
-"Often, it may be said that the interface is the device" - Herbert Kroemer (Nobel Laureate) 
+    <div class="hp-card">
+      <!-- <img class="hp-card__img" src="/images/YOUR-FIGURE.png" alt=""> -->
+      <h3><!-- title --></h3>
+      <p><!-- one or two sentences --></p>
+      <p class="hp-tags"><!-- keywords --></p>
+    </div>
 
-Research directions
-======
+    <div class="hp-card">
+      <!-- <img class="hp-card__img" src="/images/YOUR-FIGURE.png" alt=""> -->
+      <h3><!-- title --></h3>
+      <p><!-- one or two sentences --></p>
+      <p class="hp-tags"><!-- keywords --></p>
+    </div>
 
-### Electronic structure of halide perovskites
-<!-- ![Perovskites](/images/research-perovskites.png) -->
-Simulation of halide perovskite materials and their interfaces for solar cells and light-emitting devices.
+    <div class="hp-card">
+      <!-- <img class="hp-card__img" src="/images/YOUR-FIGURE.png" alt=""> -->
+      <h3><!-- title --></h3>
+      <p><!-- one or two sentences --></p>
+      <p class="hp-tags"><!-- keywords --></p>
+    </div>
 
-*DFT · interfaces · photovoltaics*
-
-### III-V semiconductors on silicon
-<!-- ![III-V on Si](/images/research-iii-v-si.png) -->
-First-principles modelling of III-V surfaces and interfaces on silicon, for silicon photonics, energy harvesting and water splitting (PhD work, INSA Rennes, 2025).
-
-*DFT · surfaces · heterointerfaces*
-
-### Methods beyond standard DFT
-<!-- ![Methods](/images/research-methods.png) -->
-Electronic-structure methods that go beyond standard DFT for more reliable band gaps and band alignments.
-
-*electronic-structure methods*
-
-Selected publications
-======
-<ul>{% for post in site.publications reversed limit:5 %}
-  {% include archive-single-cv.html %}
-{% endfor %}</ul>
-
-[See all publications →](/publications/)
-
-Contact
-======
-Institut FOTON, INSA Rennes, France  
-Email: [add your work email]
+  </div>
+</section>
