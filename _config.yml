@@ -23,7 +23,7 @@ repository               : "sreejith-pc/sreejith-pc.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "photo_cv.png"
   name             : "Sreejith PALLIKKARA CHANDRASEKHARAN"
   pronouns         : # example: "she/her"  
   bio              : "Postdoctoral researcher at Institut FOTON (INSA Rennes). I study semiconductor nanostructures (III-V on silicon for photonics, energy harvesting and water splitting) and hybrid perovskites for photovoltaics, using first-principles (DFT) and semi-empirical (DFTB) simulations and methods beyond standard DFT."
