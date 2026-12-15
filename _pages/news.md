@@ -17,3 +17,7 @@ author_profile: false
     <img src="{{ '/images/news/2026-06-thesis-prize.jpg' | relative_url }}" alt="Receiving the Fondation Université de Rennes thesis prize on stage at the 2025 doctoral ceremony">
     <figcaption>© F. Obé / Université de Rennes</figcaption>
   </figure>
+
+- **2025** — I received an **Ovshinsky Student Travel Award** from the American Physical Society (APS) for my contribution *Predictions of Wulff-Kaischew equilibrium shapes during heteroepitaxial growth of III-V on Si: DFT and in-situ experiments*, which supported my travel to present this work in the United States. [INSA Rennes prizes and distinctions](https://www.insa-rennes.fr/prix-distinctions.html).
+
+- **May 2024** — My poster *Impact of initial surface passivation on wetting properties analysis during III-V/Si epitaxy* received a **Journal of Materials Chemistry C poster prize** at the E-MRS 2024 Spring Meeting. This work was part of the ANR NUAGES project, in partnership with IES Montpellier and C2N. [INSA Rennes prizes and distinctions](https://www.insa-rennes.fr/prix-distinctions.html).
