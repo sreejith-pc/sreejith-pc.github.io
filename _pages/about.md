@@ -18,7 +18,7 @@ redirect_from:
     </div>
     <div class="hp-photo-wrap">
       <div class="hp-photo"><img src="/images/photo_cv.jpeg" alt="Sreejith Pallikkara Chandrasekharan"></div>
-      <p class="hp-where">Rennes, France</p>
+#      <p class="hp-where">Rennes, France</p>
     </div>
   </div>
 </section>
