@@ -1,7 +1,7 @@
 ---
 permalink: /news/
 title: "News"
-author_profile: true
+author_profile: false
 ---
 
 <!-- Add one item per news entry, newest first, like the one below. -->

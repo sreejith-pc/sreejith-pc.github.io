@@ -147,46 +147,13 @@ html { scroll-padding-top: 90px; }
   .hp-hero__inner, .hp-cards { grid-template-columns: 1fr; gap: 2rem; }
 }
 
-/* ---------- Inner pages: home background behind the sidebar photo ---------- */
-/* (div. so it targets the wrapper; the img also carries class author__avatar) */
-.sidebar div.author__avatar {
-  width: 64px;
-  padding: 16px;
-  background:
-    radial-gradient(closest-side, transparent 80%, var(--global-bg-color)) left top / 96px 96px no-repeat,
-    url("/images/interface-bg.svg") 62% top / auto 96px no-repeat,
-    var(--global-bg-color);
-}
-.sidebar div.author__avatar img {
-  display: block;
-  width: 64px;
-  height: 64px;
-  object-fit: cover;
-  box-sizing: border-box;
-  padding: 2px;
-  border: 3px solid transparent;
-  border-radius: 50%;
-  background:
-    linear-gradient(var(--global-bg-color), var(--global-bg-color)) padding-box,
-    conic-gradient(#e5484d, #ff8a80, #e5484d) border-box;
-}
-@include breakpoint($large) {
-  .sidebar div.author__avatar {
-    width: auto;
-    padding: 1.6rem 0;
-    margin-bottom: 0.5rem;
-    text-align: center;
-    background:
-      linear-gradient(to bottom, transparent 70%, var(--global-bg-color)),
-      linear-gradient(to right, var(--global-bg-color) 0%, transparent 25%, transparent 75%, var(--global-bg-color) 100%),
-      url("/images/interface-bg.svg") center / cover no-repeat,
-      var(--global-bg-color);
-  }
-  .sidebar div.author__avatar img {
-    display: inline-block;
-    width: auto;
-    height: auto;
-    padding: 5px;
-    border-width: 6px;
-  }
+/* ---------- Inner pages: no sidebar profile, centre the content ---------- */
+#main:not(:has(.sidebar)) > .page,
+#main:not(:has(.sidebar)) > .archive {
+  float: none;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-left: 0;
+  padding-right: 0;
 }
