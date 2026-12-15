@@ -8,6 +8,11 @@ author_profile: true
 
 - **Jun 2026** — My PhD thesis, *Advanced DFT modeling of surfaces and interfaces for the monolithic integration of III-V semiconductors on Si* (supervised by Laurent Pedesseau and Charles Cornet, Institut FOTON), received the **2nd Thesis Prize** from the Fondation Université de Rennes. The prize was awarded at the Promotion 2025 doctoral ceremony on 19 June 2026 at Le Diapason, Rennes. [Read the Université de Rennes article](https://actu.univ-rennes.fr/actualites/la-fondation-remet-ses-prix-de-these-aux-docteures-et-docteurs-diplomes-en-2025).
 
+  <figure style="max-width: 640px; margin: 0.75em 0 1em;">
+    <img src="{{ '/images/news/2026-06-thesis-prize-laureates.jpg' | relative_url }}" alt="Group photo of the 2025 Fondation Université de Rennes thesis prize laureates">
+    <figcaption>The 2025 thesis prize laureates. © F. Obé / Université de Rennes</figcaption>
+  </figure>
+
   <figure style="max-width: 420px; margin: 0.75em 0 1.5em;">
     <img src="{{ '/images/news/2026-06-thesis-prize.jpg' | relative_url }}" alt="Receiving the Fondation Université de Rennes thesis prize on stage at the 2025 doctoral ceremony">
     <figcaption>© F. Obé / Université de Rennes</figcaption>
