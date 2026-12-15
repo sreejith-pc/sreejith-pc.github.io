@@ -173,3 +173,18 @@ html { scroll-padding-top: 90px; }
     url("/images/interface-bg.svg") right center / cover no-repeat,
     var(--global-bg-color);
 }
+
+/* Inner pages: home background across the whole page (fixed, behind the text) */
+body:has(#main h1.page__title)::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(to right, var(--global-bg-color) 0%, color-mix(in srgb, var(--global-bg-color) 80%, transparent) 45%, color-mix(in srgb, var(--global-bg-color) 35%, transparent) 100%),
+    url("/images/interface-bg.svg") right center / cover no-repeat,
+    var(--global-bg-color);
+}
+body:has(#main h1.page__title) { background: transparent; }
+body:has(#main h1.page__title) #main:not(:has(.sidebar)) h1.page__title { background: none; }
