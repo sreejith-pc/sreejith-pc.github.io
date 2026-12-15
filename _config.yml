@@ -161,6 +161,11 @@ analytics:
   google:
     tracking_id          :
 
+# Public visitor counter in the footer (GoatCounter, no cookies).
+# Set to your GoatCounter site code (the "xxx" in xxx.goatcounter.com),
+# or leave empty to hide the counter.
+goatcounter_code         : "sreejith-pc"
+
 
 # Reading Files
 include:

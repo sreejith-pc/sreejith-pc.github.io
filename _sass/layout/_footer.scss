@@ -70,6 +70,13 @@
   font-size: $type-size-7;
 }
 
+.page__footer-visits {
+  margin-top: 0.25em;
+  font-family: $global-font-family;
+  font-size: $type-size-7;
+  opacity: 0.8;
+}
+
 .page__footer-follow {
   ul {
     margin: 0;

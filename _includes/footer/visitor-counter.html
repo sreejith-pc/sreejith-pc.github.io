@@ -1,0 +1,23 @@
+{% if site.goatcounter_code and site.goatcounter_code != "" %}
+<div class="page__footer-visits" id="gc-visits" hidden>
+  <i class="fas fa-eye" aria-hidden="true"></i> <span id="gc-visits-count"></span> visits
+</div>
+<script data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<script>
+  (function () {
+    var r = new XMLHttpRequest();
+    r.addEventListener('load', function () {
+      if (this.status !== 200) return;
+      try {
+        var count = JSON.parse(this.responseText).count;
+        if (!count) return;
+        document.getElementById('gc-visits-count').textContent = count;
+        document.getElementById('gc-visits').hidden = false;
+      } catch (e) {}
+    });
+    r.open('GET', 'https://{{ site.goatcounter_code }}.goatcounter.com/counter/TOTAL.json');
+    r.send();
+  })();
+</script>
+{% endif %}
