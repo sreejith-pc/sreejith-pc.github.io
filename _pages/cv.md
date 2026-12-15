@@ -26,7 +26,6 @@ Education
 Research interests
 ======
 * Hybrid halide perovskites: electronic structure, interfaces and heterostructures
-#* Band alignment at interfaces with semi-empirical DFTB methods
 * III-V semiconductors on silicon for photonics, energy harvesting and water splitting
 * Electronic-structure methods beyond standard DFT
 
