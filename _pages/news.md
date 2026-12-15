@@ -18,7 +18,7 @@ author_profile: false
     <figcaption>© F. Obé / Université de Rennes</figcaption>
   </figure>
 
-- **Mar 2025** — **Iris M. Ovshinsky Student Travel Award**, American Physical Society (APS) Division of Materials Physics, for the contribution *Predictions of Wulff-Kaischew equilibrium shapes during heteroepitaxial growth of III-V on Si: DFT and in-situ experiments*, APS Global Physics Summit (16–21 March 2025, Anaheim, USA). [Institut FOTON news](https://www.institut-foton.eu/sreejith-pallikkara-chandrasekharan-laureat-du-ovshinsky-student-travel-awards/).
+- **Mar 2025** — **Iris M. Ovshinsky Student Travel Award**, American Physical Society (APS) Division of Materials Physics, for the contribution *Predictions of Wulff-Kaischew equilibrium shapes during heteroepitaxial growth of III-V on Si: DFT and in-situ experiments*, APS Global Physics Summit (16–21 March 2025, Anaheim, USA). [Institut FOTON news](https://www.institut-foton.eu/sreejith-pallikkara-chandrasekharan-laureat-du-ovshinsky-student-travel-awards/) · [APS DMP Winter 2025 newsletter](https://engage.aps.org/dmp/resources/newsletters/archived-newsletters/winter-2025).
 
   <figure style="max-width: 560px; margin: 0.75em 0 1.5em;">
     <img src="{{ '/images/news/2025-03-aps-ovshinsky-award.jpg' | relative_url }}" alt="Holding the APS Ovshinsky Student Travel Award certificate at the 2025 APS Global Physics Summit">
